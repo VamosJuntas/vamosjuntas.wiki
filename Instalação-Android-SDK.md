@@ -10,7 +10,7 @@ Você vai precisar instalar:<br/>
 `2. "Android SDK Platform-tools (latest)`<br/>
 `3. "Android SDK Build-tools" (latest)]`<br/>
 
-Instale a imagem do emulador<br/>
+Baixe a System Image rodando o comando abaixo: <br/>
 `./android sdk`
 
 Crie o Virtual Device<br/>
