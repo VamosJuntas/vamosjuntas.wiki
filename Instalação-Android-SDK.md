@@ -8,7 +8,7 @@ Abra o SDK manager rodando: /caminho/do/sdk/android-sdk-macosx/tools/android
 Você vai precisar instalar:<br/>
 `1. "SDK Platform" for android-22`<br/>
 `2. "Android SDK Platform-tools (latest)`<br/>
-`3. "Android SDK Build-tools" (latest)]`<br/>
+`3. "Android SDK Build-tools" (latest)`<br/>
 
 Baixe a System Image rodando o comando abaixo: <br/>
 `./android sdk`
