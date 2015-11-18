@@ -5,10 +5,10 @@ Configure a variável de ambiente para o SDK:<br/>
 `export ANDROID_HOME='/caminho/do/sdk/android-sdk-macosx'`
 
 Abra o SDK manager rodando: /caminho/do/sdk/android-sdk-macosx/tools/android
-Você vai precisar instalar:
-`1. "SDK Platform" for android-22`
-`2. "Android SDK Platform-tools (latest)`
-`3. "Android SDK Build-tools" (latest)]`
+Você vai precisar instalar:<br/>
+`1. "SDK Platform" for android-22`<br/>
+`2. "Android SDK Platform-tools (latest)`<br/>
+`3. "Android SDK Build-tools" (latest)]`<br/>
 
 Depois configure o ionic para usar Android:<br/>
 `$ ionic platform add android`<br/>
