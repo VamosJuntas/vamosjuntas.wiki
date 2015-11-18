@@ -10,6 +10,12 @@ Você vai precisar instalar:<br/>
 `2. "Android SDK Platform-tools (latest)`<br/>
 `3. "Android SDK Build-tools" (latest)]`<br/>
 
+Instale a imagem do emulador<br/>
+`./android sdk`
+
+Crie o Virtual Device</br>
+./android avd
+
 Depois configure o ionic para usar Android:<br/>
 `$ ionic platform add android`<br/>
 `$ ionic build android`<br/>
