@@ -98,3 +98,30 @@ npm run lint
 ## Como adicionar características específicas entre ambientes?
 
 Nós estamos usando o arquivo _templates/appSettings.js_ junto com [gulp-preprocess](https://www.npmjs.com/package/gulp-preprocess) para passar variáveis para a aplicação Angular dependendo do ambiente.
+
+Se você precisar adicionar novas variáves à aplicação, siga os seguintes passos:
+
+1. Adicione uma nova propriedade ao objeto global appSettings
+
+2. O encapsule dentro de condicionais comentados para ambientes específicos, para que a tarefa de _build_ do gulp possa preprocessar a cópia do arquivo appSettings com os valores corretos de propriedade no diretório fonte do nosso projeto.
+
+```
+// @if NODE_ENV == 'DEVELOPMENT'
+mapsAPIBaseUrl: '/maps/api/place'
+// @endif
+```
+3. Você pode agora usar esta propriedade no código JavaScript.
+
+Por exemplo:
+```
+angular.module('vamosJuntas').constant('PlacesAPI', {
+   autoCompleteBaseUrl: AppSettings.mapsAPIBaseUrl + '/autocomplete/json?',
+   coordinatesBaseUrl: AppSettings.mapsAPIBaseUrl + '/details/json?',
+   nearbySearchBaseUrl: AppSettings.mapsAPIBaseUrl + '/nearbysearch/json?'
+});
+```
+
+## Problemas de CORS no desenvolvimento:
+Se você já utilizou `ionic serve` ou `ionic run` com recarregamento automático e acessando endpoints de APIs externas, você provavelmente já passou por algum problema de CORS.
+
+Para mais informações, veja o artigo: http://blog.ionic.io/handling-cors-issues-in-ionic
