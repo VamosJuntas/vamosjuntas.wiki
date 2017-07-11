@@ -1,0 +1,100 @@
+# Vamos Juntas
+Aplicação mobile do VamosJuntos.
+
+## Configurações
+
+O que é a [Chave do Google Maps](https://developers.google.com/maps/documentation/javascript/get-api-key). Acesse o link [Chaves API para a API padrão (em inglês)](https://developers.google.com/maps/documentation/javascript/get-api-key#key) para criar a chave.
+
+Quando você tiver sua chave em mãos, a exporte com o seguinte comando: 
+`export API_KEY=your Key`
+Depois que você digitar
+`npm run serve`
+pela primeira vez, o arquivo de configuração será gerado para você.
+
+Nós recomendamos que o `nvm` (Node Version Manager/Gerenciador de versões do Node) se você quiser instalar e gerenciar diferentes versões do Node e relacionar diferentes versões a repositórios específicos. ([download](https://github.com/creationix/nvm)).
+
+Depois de instalar o nvm, sugerimos que execute 
+`nvm install 4.3.1`
+para que a versão recomendada do projeto seja instalada.
+
+Execute `nvm use` para utilizar a versão do node definida no arquivo *.nvmrc*. 
+
+Execute `npm install` para instalar todas as dependências do node.
+
+## Execução no navegador
+
+O projeto pode ser executado no navegador do seu laptop com o seguinte comando:
+
+```
+npm run serve
+```
+
+
+## Testes
+
+
+#### Testes durante o desenvolvimento
+
+
+Se você quiser executar os testes unitários de que eles rodem a cada atualização do código-fonte, você pode fazê-lo através do seguinte comando:
+
+```
+npm run watch-unit-test
+```
+
+Se você quiser executar os testes funcionais mais rápido, use:
+
+```
+npm run ionic
+```
+
+Isso deixará o Ionic rodando no seu terminal. Abra outra aba do terminal e execute:
+
+```
+npm run dev-functional-test
+```
+
+#### Testes mais extensivos – Para ferramenta de Integração Contínua (CI)
+
+Executar ambos testes unitários e funcionais:
+
+```
+npm run ci
+```
+
+Executar **apenas** testes funcionais (isso irá também atualizar os webdrivers e compilar o CSS):
+
+```
+npm run functional-test
+```
+
+Executar **apenas** testes unitários:
+
+```
+npm run unit-test
+```
+
+
+## CSS
+
+Compilar o CSS:
+
+```
+npm run build-css
+```
+
+Executar o CSS de forma que ele se atualize de forma automática:
+
+```
+npm run watch-css
+```
+
+## Linter
+
+```
+npm run lint
+```
+
+## Como adicionar características específicas entre ambientes?
+
+Nós estamos usando o arquivo _templates/appSettings.js_ junto com [gulp-preprocess](https://www.npmjs.com/package/gulp-preprocess) para passar variáveis para a aplicação Angular dependendo do ambiente.
