@@ -129,6 +129,6 @@ Se você já utilizou `ionic serve` ou `ionic run` com recarregamento automátic
 Para mais informações, veja o artigo: http://blog.ionic.io/handling-cors-issues-in-ionic
 
 ## Contribua
-Se quer conhecer mais sobre este Projeto você pode acessar o board com as histórias no [Waffle](https://waffle.io/VamosJuntas/vamosjuntas), seguir os passos acima e começar a contribuir.
+Se quer conhecer mais sobre este projeto você pode acessar o board com as histórias no [Waffle](https://waffle.io/VamosJuntas/vamosjuntas), seguir os passos acima e começar a contribuir.
 
 
