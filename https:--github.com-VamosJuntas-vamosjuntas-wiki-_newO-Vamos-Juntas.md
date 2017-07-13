@@ -1,5 +1,5 @@
 # Vamos Juntas
-Aplicação mobile do VamosJuntos.
+Aplicação mobile do Vamos Juntas
 
 ## Configurações
 
