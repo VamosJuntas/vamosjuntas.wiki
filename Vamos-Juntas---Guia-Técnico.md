@@ -1,17 +1,13 @@
 # Vamos Juntas
 Aplicação mobile do Vamos Juntas
 
-## Configurações
-
+## Pré-requisito
 O que é a [Chave do Google Maps](https://developers.google.com/maps/documentation/javascript/get-api-key). Acesse o link [Chaves API para a API padrão (em inglês)](https://developers.google.com/maps/documentation/javascript/get-api-key#key) para criar a chave.
 
+## Configurações
 Quando você tiver sua chave em mãos, a exporte com o seguinte comando: 
 
 `export API_KEY=sua chave`
-
-Depois que você digitar
-`npm run serve`
-pela primeira vez, o arquivo de configuração será gerado para você.
 
 Nós recomendamos que utilize o `nvm` (Node Version Manager/Gerenciador de versões do Node) se você quiser instalar e gerenciar diferentes versões do Node e relacionar diferentes versões a repositórios específicos. ([download](https://github.com/creationix/nvm)).
 
@@ -22,6 +18,11 @@ para que a versão recomendada do projeto seja instalada.
 Execute `nvm use` para utilizar a versão do node definida no arquivo *.nvmrc*. 
 
 Execute `npm install` para instalar todas as dependências do node.
+
+Depois que você digitar
+`npm run serve`
+pela primeira vez, o arquivo de configuração com a chave será gerado para você.
+
 
 ## Execução no navegador
 
