@@ -15,7 +15,7 @@ Depois de instalar o nvm, sugerimos que execute
 `nvm install 4.3.1`
 para que a versão recomendada do projeto seja instalada.
 
-Certifique que você está usando a versão do node especificada acima. Para garantir que esteja utilizando a versão recomendada execute `nvm use`.
+Certifique que você está usando a versão do node especificada acima. Para garantir que esteja utilizando a versão recomendada execute `nvm use 4.3.1`.
 
 Execute `npm install` para instalar todas as dependências do node.
 
