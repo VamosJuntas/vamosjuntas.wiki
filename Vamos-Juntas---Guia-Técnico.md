@@ -17,24 +17,13 @@ para que a versão recomendada do projeto seja instalada.
 
 Certifique que você está usando a versão do node especificada acima. Para garantir que esteja utilizando a versão recomendada execute `nvm use 4.3.1`.
 
+## Execução da aplicação
+
 Execute `npm install` para instalar todas as dependências do node.
 
-Depois que você digitar
-`npm run serve`
-pela primeira vez, o arquivo de configuração com a chave será gerado para você.
-
-
-## Execução no navegador
-
-O projeto pode ser executado no navegador do seu laptop com o seguinte comando:
-
-```
-npm run serve
-```
-
+Execute a aplicação com o comando `npm run serve`. Este comando vai iniciar automaticamente o servidor na porta 8080 e abrirá a aplicação no seu browser de preferência.
 
 ## Testes
-
 
 #### Testes durante o desenvolvimento
 
