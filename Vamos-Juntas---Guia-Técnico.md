@@ -9,7 +9,6 @@ Quando você tiver sua chave em mãos, a exporte com o seguinte comando:
 
 `export API_KEY=<coloque aqui sua chave>`
 
-## Chave no Bash Profile
 Coloque sua chave gerada no bash profile para que não seja necessário exporta-la toda vez que abrir um novo terminal.
 
 Nós recomendamos que utilize o `nvm` (Node Version Manager/Gerenciador de versões do Node) se você quiser instalar e gerenciar diferentes versões do Node e relacionar diferentes versões a repositórios específicos. ([download](https://github.com/creationix/nvm)).
@@ -46,6 +45,7 @@ npm run ionic-test
 Isso deixará o Ionic rodando no seu terminal. Abra outra aba do terminal e execute:
 
 ```
+node ./node_modules/protractor/bin/webdriver-manager update
 npm run dev-functional-test
 ```
 
@@ -94,7 +94,7 @@ npm run lint
 
 Nós estamos usando o arquivo _templates/appSettings.js_ junto com [gulp-preprocess](https://www.npmjs.com/package/gulp-preprocess) para passar variáveis para a aplicação Angular dependendo do ambiente.
 
-Se você precisar adicionar novas variáves à aplicação, siga os seguintes passos:
+Se você precisar adicionar novas variáveis à aplicação, siga os seguintes passos:
 
 1. Adicione uma nova propriedade ao objeto global appSettings
 
