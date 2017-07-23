@@ -9,6 +9,9 @@ Quando você tiver sua chave em mãos, a exporte com o seguinte comando:
 
 `export API_KEY=<coloque aqui sua chave>`
 
+##Configuração da chave no bash profile
+Coloque sua chave gerada no bash profile para que não seja necessário exporta-la toda vez que abrir um novo terminal.
+
 Nós recomendamos que utilize o `nvm` (Node Version Manager/Gerenciador de versões do Node) se você quiser instalar e gerenciar diferentes versões do Node e relacionar diferentes versões a repositórios específicos. ([download](https://github.com/creationix/nvm)).
 
 Depois de instalar o nvm, sugerimos que execute 
@@ -37,7 +40,7 @@ npm run watch-unit-test
 Se você quiser executar os testes funcionais mais rápido, use:
 
 ```
-npm run ionic
+npm run ionic-test
 ```
 
 Isso deixará o Ionic rodando no seu terminal. Abra outra aba do terminal e execute:
