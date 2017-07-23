@@ -7,7 +7,7 @@ O que é a [Chave do Google Maps](https://developers.google.com/maps/documentati
 ## Configurações
 Quando você tiver sua chave em mãos, a exporte com o seguinte comando: 
 
-`export API_KEY=sua chave`
+`export API_KEY=<coloque aqui sua chave>`
 
 Nós recomendamos que utilize o `nvm` (Node Version Manager/Gerenciador de versões do Node) se você quiser instalar e gerenciar diferentes versões do Node e relacionar diferentes versões a repositórios específicos. ([download](https://github.com/creationix/nvm)).
 
