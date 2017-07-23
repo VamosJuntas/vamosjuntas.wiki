@@ -28,7 +28,7 @@ Execute a aplicação com o comando `npm run serve`. Este comando vai iniciar au
 #### Testes durante o desenvolvimento
 
 
-Se você quiser executar os testes unitários de que eles rodem a cada atualização do código-fonte, você pode fazê-lo através do seguinte comando:
+Se você quiser executar os testes unitários para que eles rodem a cada atualização do código-fonte, você pode fazê-lo através do seguinte comando:
 
 ```
 npm run watch-unit-test
