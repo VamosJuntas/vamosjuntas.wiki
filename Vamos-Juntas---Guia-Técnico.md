@@ -9,7 +9,7 @@ Quando você tiver sua chave em mãos, a exporte com o seguinte comando:
 
 `export API_KEY=<coloque aqui sua chave>`
 
-## Configuração da chave no bash profile
+## Chave no Bash Profile
 Coloque sua chave gerada no bash profile para que não seja necessário exporta-la toda vez que abrir um novo terminal.
 
 Nós recomendamos que utilize o `nvm` (Node Version Manager/Gerenciador de versões do Node) se você quiser instalar e gerenciar diferentes versões do Node e relacionar diferentes versões a repositórios específicos. ([download](https://github.com/creationix/nvm)).
