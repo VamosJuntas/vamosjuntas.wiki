@@ -14,10 +14,10 @@ Coloque sua chave gerada no bash profile para que não seja necessário exporta-
 Nós recomendamos que utilize o `nvm` (Node Version Manager/Gerenciador de versões do Node) se você quiser instalar e gerenciar diferentes versões do Node e relacionar diferentes versões a repositórios específicos. ([download](https://github.com/creationix/nvm)).
 
 Depois de instalar o nvm, sugerimos que execute 
-`nvm install 4.3.1`
+`nvm install 7.10.1`
 para que a versão recomendada do projeto seja instalada.
 
-Certifique que você está usando a versão do node especificada acima. Para garantir que esteja utilizando a versão recomendada execute `nvm use 4.3.1`.
+Certifique que você está usando a versão do node especificada acima. Para garantir que esteja utilizando a versão recomendada execute `nvm use 7.10.1`.
 
 ## Execução da aplicação
 
